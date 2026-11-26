@@ -14,16 +14,6 @@ A Python Flask application that serves one vocabulary word every day through an 
 - Uses JavaScript Fetch API to connect the frontend to Flask.
 - Includes Pytest integration testing.
 
-## Tech Stack
-
-- Python
-- Flask
-- SQLite
-- HTML
-- CSS
-- JavaScript
-- Pytest
-
 ## Project Structure
 
 daily-word-api/
