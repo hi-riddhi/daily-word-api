@@ -2,6 +2,7 @@
 # Daily Word API
 
 A Python Flask application that serves one vocabulary word every day through an API and a simple interactive frontend.
+
 ![Word of the Day](readme-banner.png)
 
 ## Features
