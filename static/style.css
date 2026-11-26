@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121213;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header {
+    border-bottom: 1px solid #3a3a3c;
+    padding-bottom: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    color: #818384;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.game {
+    margin-top: 55px;
+}
+
+.date {
+    color: #818384;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.game h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.instruction {
+    color: #818384;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.word-grid {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.tile {
+    width: 55px;
+    height: 55px;
+    border: 2px solid #3a3a3c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: #121213;
+}
+
+.tile.revealed {
+    background: #538d4e;
+    border-color: #538d4e;
+    animation: flip 0.5s ease;
+}
+
+@keyframes flip {
+    0% {
+        transform: rotateX(0);
+    }
+    50% {
+        transform: rotateX(90deg);
+    }
+    100% {
+        transform: rotateX(0);
+    }
+}
+
+button {
+    background: #538d4e;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #6aaa64;
+}
+
+button:disabled {
+    background: #3a3a3c;
+    cursor: not-allowed;
+}
+
+.word-info {
+    margin-top: 35px;
+    padding: 20px;
+    border: 1px solid #3a3a3c;
+    border-radius: 8px;
+}
+
+.word-info h2 {
+    color: #6aaa64;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.word-info p {
+    color: #d7dadc;
+    line-height: 1.6;
+}
+
+.message {
+    color: #818384;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 70px;
+    color: #818384;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .tile {
+        width: 42px;
+        height: 42px;
+        font-size: 19px;
+    }
+
+    .game h2 {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Word</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>DAILY WORD</h1>
+            <p class="subtitle">A new word. Every single day.</p>
+        </header>
+
+        <section class="game">
+            <p class="date" id="today-date"></p>
+
+            <h2>Discover today's word</h2>
+            <p class="instruction">Click below to reveal your daily word.</p>
+
+            <div class="word-grid" id="word-grid">
+                <!-- Letter tiles will be created using JavaScript -->
+            </div>
+
+            <button id="reveal-button">Reveal Today's Word</button>
+
+            <div class="word-info" id="word-info" hidden>
+                <h2 id="revealed-word"></h2>
+                <p id="word-meaning"></p>
+            </div>
+
+            <p class="message" id="message"></p>
+        </section>
+
+        <footer>
+            <p>Come back tomorrow for a new word.</p>
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
